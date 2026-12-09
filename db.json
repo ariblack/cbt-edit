@@ -1,0 +1,1221 @@
+{
+  "siswa": [
+    {
+      "id": "1781659409138iox1",
+      "username": "1001",
+      "nama": "Adi Prasetyo",
+      "kelas": "X-PH",
+      "status": "Belum",
+      "nilaiOtomatis": 0,
+      "nilaiEsai": 0,
+      "totalNilai": 0,
+      "na": 0,
+      "jawabanSiswa": {},
+      "paketId": null,
+      "pelanggaran": 0,
+      "logPelanggaran": [],
+      "selesaiOtomatis": false,
+      "ujianMulai": null
+    },
+    {
+      "id": "17816594091395sal",
+      "username": "114502",
+      "nama": "Andreas Seran Klau",
+      "kelas": "X-PH",
+      "status": "Selesai",
+      "nilaiOtomatis": 60,
+      "nilaiEsai": 0,
+      "totalNilai": 60,
+      "na": 60,
+      "jawabanSiswa": {
+        "0": "B",
+        "1": "B",
+        "2": "B",
+        "3": "B",
+        "4": "A",
+        "5": "C",
+        "6": "C",
+        "7": "B",
+        "8": "C",
+        "9": "B",
+        "10": "B",
+        "11": "A",
+        "12": "D",
+        "13": "C",
+        "14": "C",
+        "15": "A",
+        "16": "C",
+        "17": "C",
+        "18": "B",
+        "19": "B",
+        "20": "C",
+        "21": "A",
+        "22": "B",
+        "23": "C",
+        "24": "D",
+        "25": "D",
+        "26": "B",
+        "27": "B",
+        "28": "B",
+        "29": "B",
+        "30": "C",
+        "31": "B",
+        "32": "A",
+        "33": "B",
+        "34": "B"
+      },
+      "paketId": 1781662525253,
+      "pelanggaran": 0,
+      "logPelanggaran": [],
+      "selesaiOtomatis": false,
+      "ujianMulai": 1781662973749,
+      "jawabanAutoSave": {
+        "0": "B",
+        "1": "B",
+        "2": "B",
+        "3": "B",
+        "4": "A",
+        "5": "C",
+        "6": "C",
+        "7": "B",
+        "8": "C",
+        "9": "B",
+        "10": "B",
+        "11": "A",
+        "12": "D",
+        "13": "C",
+        "14": "C",
+        "15": "A",
+        "16": "C",
+        "17": "C",
+        "18": "B",
+        "19": "B",
+        "20": "C",
+        "21": "A",
+        "22": "B",
+        "23": "C",
+        "24": "D",
+        "25": "D",
+        "26": "B",
+        "27": "B",
+        "28": "B",
+        "29": "B",
+        "30": "C",
+        "31": "B",
+        "32": "A"
+      }
+    },
+    {
+      "id": "1781659409139maem",
+      "username": "115001",
+      "nama": "Aulia Lathifa",
+      "kelas": "X-DKV",
+      "status": "Selesai",
+      "nilaiOtomatis": 69,
+      "nilaiEsai": 0,
+      "totalNilai": 69,
+      "na": 69,
+      "jawabanSiswa": {
+        "0": "D",
+        "1": "B",
+        "2": "A",
+        "3": "A",
+        "4": "C",
+        "5": "A",
+        "6": "D",
+        "7": "B",
+        "8": "B",
+        "9": "D",
+        "10": "A",
+        "11": "A",
+        "12": "C",
+        "13": "C",
+        "14": "B",
+        "15": "A",
+        "16": "D",
+        "17": "A",
+        "18": "B",
+        "19": "D",
+        "20": "C",
+        "21": "C",
+        "22": "B",
+        "23": "B",
+        "24": "D",
+        "25": "B",
+        "26": "B",
+        "27": "A",
+        "28": "A",
+        "29": "C",
+        "30": "C",
+        "31": "A",
+        "32": "A",
+        "33": "D",
+        "34": "D"
+      },
+      "paketId": 1781662503618,
+      "pelanggaran": 0,
+      "logPelanggaran": [],
+      "selesaiOtomatis": false,
+      "ujianMulai": 1781662651008,
+      "jawabanAutoSave": {
+        "0": "D",
+        "1": "B",
+        "2": "A",
+        "3": "A",
+        "4": "C",
+        "5": "A",
+        "6": "D",
+        "7": "B",
+        "8": "B",
+        "9": "D",
+        "10": "A",
+        "11": "A",
+        "12": "C",
+        "13": "C",
+        "14": "B",
+        "15": "A",
+        "16": "D",
+        "17": "A",
+        "18": "B",
+        "19": "D",
+        "20": "C",
+        "21": "C",
+        "22": "B",
+        "23": "B",
+        "24": "D",
+        "25": "B",
+        "26": "B",
+        "27": "A",
+        "28": "A",
+        "29": "C",
+        "30": "C",
+        "31": "A"
+      }
+    },
+    {
+      "id": "17816594091398gur",
+      "username": "216102",
+      "nama": "Farachmania Nur Detisa",
+      "kelas": "X-DKV",
+      "status": "Selesai",
+      "nilaiOtomatis": 74,
+      "nilaiEsai": 0,
+      "totalNilai": 74,
+      "na": 74,
+      "jawabanSiswa": {
+        "0": "B",
+        "1": "B",
+        "2": "B",
+        "3": "B",
+        "4": "B",
+        "5": "C",
+        "6": "C",
+        "7": "D",
+        "8": "D",
+        "9": "B",
+        "10": "A",
+        "11": "D",
+        "12": "B",
+        "13": "C",
+        "14": "B",
+        "15": "A",
+        "16": "C",
+        "17": "C",
+        "18": "C",
+        "19": "A",
+        "20": "B",
+        "21": "A",
+        "22": "C",
+        "23": "B",
+        "24": "D",
+        "25": "C",
+        "27": "C",
+        "28": "B",
+        "29": "C",
+        "30": "A",
+        "31": "C",
+        "32": "A",
+        "33": "C"
+      },
+      "paketId": 1781662503618,
+      "pelanggaran": 0,
+      "logPelanggaran": [],
+      "selesaiOtomatis": false,
+      "ujianMulai": 1781663183086,
+      "jawabanAutoSave": {
+        "0": "B",
+        "1": "B",
+        "2": "B",
+        "3": "B",
+        "4": "B",
+        "5": "C",
+        "6": "C",
+        "7": "D",
+        "8": "D",
+        "9": "B",
+        "10": "A",
+        "11": "D",
+        "12": "B",
+        "13": "C",
+        "14": "B",
+        "15": "A",
+        "16": "C",
+        "17": "C",
+        "18": "C",
+        "19": "A",
+        "20": "B",
+        "21": "A",
+        "22": "C",
+        "23": "B",
+        "24": "D",
+        "25": "C",
+        "27": "C",
+        "28": "B",
+        "29": "C",
+        "30": "A",
+        "31": "C"
+      }
+    }
+  ],
+  "bankSoal": [
+    {
+      "id": 1781135820221,
+      "mapel": "TEST",
+      "kelas": "X",
+      "daftarSoal": [
+        {
+          "id": 1781135820221.6611,
+          "konten": "Siapakah penulis novel \"Laskar Pelangi\"?",
+          "pilihan": [
+            "Andrea Hirata",
+            "Habiburrahman El Shirazy",
+            "Tere Liye",
+            "Dee Lestari"
+          ],
+          "kunci": "A"
+        },
+        {
+          "id": 1781135820221.861,
+          "konten": "Ibukota negara Jepang adalah?",
+          "pilihan": [
+            "Osaka",
+            "Kyoto",
+            "Tokyo",
+            "Seoul"
+          ],
+          "kunci": "C"
+        },
+        {
+          "id": 1781135820221.718,
+          "konten": "Planet terbesar di tata surya kita adalah?",
+          "pilihan": [
+            "Mars",
+            "Bumi",
+            "Saturnus",
+            "Yupiter"
+          ],
+          "kunci": "D"
+        },
+        {
+          "id": 1781135820221.7883,
+          "konten": "Berapa hasil dari 12 × 8?",
+          "pilihan": [
+            "84",
+            "96",
+            "108",
+            "72"
+          ],
+          "kunci": "B"
+        },
+        {
+          "id": 1781135820221.2595,
+          "konten": "Hewan nasional Indonesia yang dikenal sebagai komodo habitat aslinya berada di?",
+          "pilihan": [
+            "Kalimantan",
+            "Sumatera",
+            "Pulau Komodo, Nusa Tenggara Timur",
+            "Sulawesi"
+          ],
+          "kunci": "C"
+        },
+        {
+          "id": 1781135820221.9368,
+          "konten": "Siapakah presiden pertama Republik Indonesia?",
+          "pilihan": [
+            "Soekarno",
+            "Mohammad Hatta",
+            "Suharto",
+            "B.J. Habibie"
+          ],
+          "kunci": "A"
+        },
+        {
+          "id": 1781135820221.8557,
+          "konten": "Unsur kimia dengan simbol \"O\" adalah?",
+          "pilihan": [
+            "Osmium",
+            "Oksigen",
+            "Emas",
+            "Perak"
+          ],
+          "kunci": "B"
+        },
+        {
+          "id": 1781135820221.5266,
+          "konten": "Sungai terpanjang di dunia adalah?",
+          "pilihan": [
+            "Sungai Nil",
+            "Sungai Amazon",
+            "Sungai Mississippi",
+            "Sungai Yangtze"
+          ],
+          "kunci": "A"
+        },
+        {
+          "id": 1781135820221.9492,
+          "konten": "Dalam sistem pernapasan manusia, organ yang berfungsi sebagai pertukaran oksigen dan karbon dioksida adalah?",
+          "pilihan": [
+            "Bronkus",
+            "Trakea",
+            "Alveolus",
+            "Faring"
+          ],
+          "kunci": "C"
+        },
+        {
+          "id": 1781135820221.0483,
+          "konten": "Tahun berapa Indonesia memproklamasikan kemerdekaannya?",
+          "pilihan": [
+            "1944",
+            "1945",
+            "1946",
+            "1949"
+          ],
+          "kunci": "B"
+        }
+      ]
+    },
+    {
+      "id": 1781662503618,
+      "mapel": "KODING",
+      "kelas": "X",
+      "daftarSoal": [
+        {
+          "id": 1781662503618.4888,
+          "konten": "Saat kamu memecah masalah besar menjadi bagian kecil agar lebih mudah diselesaikan, itu disebut...",
+          "pilihan": [
+            "Abstraksi",
+            "Dekomposisi",
+            "Algoritma",
+            "Evaluasi"
+          ],
+          "kunci": "B"
+        },
+        {
+          "id": 1781662503618.2615,
+          "konten": "Contoh berpikir komputasional dalam kehidupan sehari-hari adalah...",
+          "pilihan": [
+            "Menghafal rumus",
+            "Mengurutkan langkah membuat mie instan",
+            "Menggambar bebas",
+            "Menonton video"
+          ],
+          "kunci": "B"
+        },
+        {
+          "id": 1781662503618.0845,
+          "konten": "Tujuan utama berpikir komputasional adalah...",
+          "pilihan": [
+            "Membuat komputer lebih cepat",
+            "Menyelesaikan masalah secara sistematis",
+            "Menghafal coding",
+            "Menggambar UI"
+          ],
+          "kunci": "B"
+        },
+        {
+          "id": 1781662503618.8535,
+          "konten": "Pola yang sama dalam beberapa masalah disebut...",
+          "pilihan": [
+            "Generalisasi",
+            "Dekomposisi",
+            "Pengenalan pola",
+            "Debugging"
+          ],
+          "kunci": "C"
+        },
+        {
+          "id": 1781662503618.7214,
+          "konten": "Dalam membuat program, langkah-langkah logis disebut...",
+          "pilihan": [
+            "Data",
+            "Flowchart",
+            "Algoritma",
+            "Input"
+          ],
+          "kunci": "C"
+        },
+        {
+          "id": 1781662503618.2769,
+          "konten": "Yang termasuk 4 pilar berpikir komputasional adalah...",
+          "pilihan": [
+            "Input, proses, output",
+            "Dekomposisi, pola, abstraksi, algoritma",
+            "Hardware, software, brainware",
+            "Coding, testing, deploy, maintenance"
+          ],
+          "kunci": "B"
+        },
+        {
+          "id": 1781662503618.7146,
+          "konten": "Abstraksi berarti...",
+          "pilihan": [
+            "Menghapus semua data",
+            "Fokus pada hal penting saja",
+            "Menambah detail",
+            "Membuat kode panjang"
+          ],
+          "kunci": "B"
+        },
+        {
+          "id": 1781662503618.2227,
+          "konten": "Contoh dekomposisi adalah...",
+          "pilihan": [
+            "Menyusun jadwal harian menjadi beberapa kegiatan",
+            "Menghapus file",
+            "Membuat desain grafis",
+            "Mengedit video"
+          ],
+          "kunci": "A"
+        },
+        {
+          "id": 1781662503618.9888,
+          "konten": "Pengenalan pola membantu kita untuk...",
+          "pilihan": [
+            "Menghafal data",
+            "Menemukan kesamaan antar masalah",
+            "Menghapus error",
+            "Membuat UI"
+          ],
+          "kunci": "B"
+        },
+        {
+          "id": 1781662503618.2114,
+          "konten": "Algoritma harus bersifat...",
+          "pilihan": [
+            "Acak",
+            "Tidak jelas",
+            "Logis dan terstruktur",
+            "Panjang"
+          ],
+          "kunci": "C"
+        },
+        {
+          "id": 1781662503618.1516,
+          "konten": "Multimedia adalah gabungan dari...",
+          "pilihan": [
+            "Teks saja",
+            "Audio saja",
+            "Teks, gambar, audio, video",
+            "Program saja"
+          ],
+          "kunci": "C"
+        },
+        {
+          "id": 1781662503618.9006,
+          "konten": "Contoh multimedia interaktif adalah...",
+          "pilihan": [
+            "Buku cetak",
+            "Video YouTube",
+            "Game edukasi",
+            "Koran"
+          ],
+          "kunci": "C"
+        },
+        {
+          "id": 1781662503618.017,
+          "konten": "Perkembangan multimedia dipengaruhi oleh...",
+          "pilihan": [
+            "Teknologi komputer",
+            "Cuaca",
+            "Musik tradisional",
+            "Lukisan"
+          ],
+          "kunci": "A"
+        },
+        {
+          "id": 1781662503618.8186,
+          "konten": "Multimedia linear berarti...",
+          "pilihan": [
+            "Bisa dikontrol user",
+            "Tidak interaktif",
+            "Berbasis AI",
+            "Menggunakan coding"
+          ],
+          "kunci": "B"
+        },
+        {
+          "id": 1781662503618.079,
+          "konten": "Software untuk membuat desain grafis adalah...",
+          "pilihan": [
+            "Word",
+            "Excel",
+            "Photoshop",
+            "Notepad"
+          ],
+          "kunci": "C"
+        },
+        {
+          "id": 1781662503618.9392,
+          "konten": "AI adalah singkatan dari...",
+          "pilihan": [
+            "Automatic Input",
+            "Analog Interface",
+            "Advanced Internet",
+            "Artificial Intelligence"
+          ],
+          "kunci": "D"
+        },
+        {
+          "id": 1781662503618.2996,
+          "konten": "AI digunakan untuk...",
+          "pilihan": [
+            "Menyimpan buku",
+            "Menulis manual",
+            "Menghapus file",
+            "Membantu pengambilan keputusan"
+          ],
+          "kunci": "D"
+        },
+        {
+          "id": 1781662503618.7573,
+          "konten": "Contoh AI dalam kehidupan sehari-hari...",
+          "pilihan": [
+            "Kalkulator biasa",
+            "Mesin tik",
+            "Rekomendasi film di aplikasi",
+            "Buku tulis"
+          ],
+          "kunci": "C"
+        },
+        {
+          "id": 1781662503618.0566,
+          "konten": "Chatbot termasuk dalam...",
+          "pilihan": [
+            "Hardware",
+            "AI",
+            "Software biasa",
+            "Database"
+          ],
+          "kunci": "B"
+        },
+        {
+          "id": 1781662503618.229,
+          "konten": "Machine Learning adalah bagian dari...",
+          "pilihan": [
+            "Artificial Intelligence",
+            "Software",
+            "Jaringan",
+            "Hardware"
+          ],
+          "kunci": "A"
+        },
+        {
+          "id": 1781662503618.7937,
+          "konten": "Etika dalam penggunaan AI berarti...",
+          "pilihan": [
+            "Menggunakan AI secara bertanggung jawab",
+            "Menggunakan AI secara gratis",
+            "Menghindari AI sepenuhnya",
+            "Menggunakan AI secara bebas"
+          ],
+          "kunci": "A"
+        },
+        {
+          "id": 1781662503618.6326,
+          "konten": "Salah satu risiko AI adalah...",
+          "pilihan": [
+            "Terlalu cepat",
+            "Mahal",
+            "Tidak bisa digunakan",
+            "Bias data"
+          ],
+          "kunci": "D"
+        },
+        {
+          "id": 1781662503618.3032,
+          "konten": "Data yang tidak seimbang dapat menyebabkan...",
+          "pilihan": [
+            "Program cepat",
+            "Bias AI",
+            "Error komputer",
+            "Hardware rusak"
+          ],
+          "kunci": "B"
+        },
+        {
+          "id": 1781662503618.5576,
+          "konten": "Plagiarisme dengan AI berarti...",
+          "pilihan": [
+            "Menggunakan AI dengan benar",
+            "Menyalin hasil AI dengan izin",
+            "Membuat program",
+            "Menyalin hasil AI tanpa izin"
+          ],
+          "kunci": "D"
+        },
+        {
+          "id": 1781662503618.8965,
+          "konten": "AI harus digunakan untuk...",
+          "pilihan": [
+            "Menipu",
+            "Membantu robot",
+            "Menggantikan manusia sepenuhnya",
+            "Membantu manusia"
+          ],
+          "kunci": "D"
+        },
+        {
+          "id": 1781662503618.7913,
+          "konten": "Langkah awal dalam berpikir komputasional adalah...",
+          "pilihan": [
+            "Dekomposisi",
+            "Coding",
+            "Testing",
+            "Debugging"
+          ],
+          "kunci": "A"
+        },
+        {
+          "id": 1781662503618.692,
+          "konten": "Flowchart digunakan untuk...",
+          "pilihan": [
+            "Menggambar objek",
+            "Menyimpan data",
+            "Menggambarkan algoritma",
+            "Mengedit video"
+          ],
+          "kunci": "C"
+        },
+        {
+          "id": 1781662503618.71,
+          "konten": "Output dari program adalah...",
+          "pilihan": [
+            "Input",
+            "Proses",
+            "Hasil",
+            "Data"
+          ],
+          "kunci": "C"
+        },
+        {
+          "id": 1781662503618.5215,
+          "konten": "Input adalah...",
+          "pilihan": [
+            "Hasil",
+            "Masukan",
+            "Proses",
+            "Output"
+          ],
+          "kunci": "B"
+        },
+        {
+          "id": 1781662503618.6033,
+          "konten": "Debugging adalah...",
+          "pilihan": [
+            "Menulis kode",
+            "Memperbaiki error",
+            "Menghapus file",
+            "Mencari dan memecah masalah"
+          ],
+          "kunci": "D"
+        },
+        {
+          "id": 1781662503618.4333,
+          "konten": "Contoh algoritma sederhanA. ..",
+          "pilihan": [
+            "Bermain game",
+            "Menggambar",
+            "Mencuci baju",
+            "Langkah membuat mie instan"
+          ],
+          "kunci": "D"
+        },
+        {
+          "id": 1781662503618.5623,
+          "konten": "Multimedia digunakan dalam pendidikan untuk...",
+          "pilihan": [
+            "Membantu pembelajaran",
+            "Membantu tugas siswa",
+            "Mengganti guru",
+            "Menghapus buku"
+          ],
+          "kunci": "A"
+        },
+        {
+          "id": 1781662503618.218,
+          "konten": "AI dalam kesehatan digunakan untuk...",
+          "pilihan": [
+            "Bermain game",
+            "Mengupdate Data Pasien",
+            "Menulis catatan",
+            "Menghapus data"
+          ],
+          "kunci": "B"
+        },
+        {
+          "id": 1781662503618.2712,
+          "konten": "Salah satu contoh abstraksi adalah...",
+          "pilihan": [
+            "Menghapus semua data",
+            "Menambah detail",
+            "Mengambil inti informasi",
+            "Menyalin data"
+          ],
+          "kunci": "C"
+        },
+        {
+          "id": 1781662503618.825,
+          "konten": "Pengenalan pola penting untuk...",
+          "pilihan": [
+            "Menghafal",
+            "Menyelesaikan masalah serupa",
+            "Menggambar",
+            "Menulis"
+          ],
+          "kunci": "B"
+        }
+      ]
+    },
+    {
+      "id": 1781662525253,
+      "mapel": "HOUSE KEEPING",
+      "kelas": "X",
+      "daftarSoal": [
+        {
+          "id": 1781662525252.451,
+          "konten": "Apa tugas utama dari bagian housekeeping di hotel?",
+          "pilihan": [
+            "Melayani tamu di restoran",
+            "Menjaga kebersihan dan kerapihan area hotel",
+            "Mengantar tamu ke kamar",
+            "Menjaga keamanan hotel"
+          ],
+          "kunci": "B"
+        },
+        {
+          "id": 1781662525252.6738,
+          "konten": "Housekeeping termasuk ke dalam divisi...",
+          "pilihan": [
+            "Front Office",
+            "Food &amp; Beverage",
+            "Rooms Division",
+            "Security"
+          ],
+          "kunci": "C"
+        },
+        {
+          "id": 1781662525252.3618,
+          "konten": "Apa yang dimaksud dengan linen dalam housekeeping?",
+          "pilihan": [
+            "Pakaian tamu",
+            "Peralatan makan",
+            "Kain atau tekstil yang digunakan dalam operasional hotel",
+            "Alat kebersihan"
+          ],
+          "kunci": "C"
+        },
+        {
+          "id": 1781662525252.1099,
+          "konten": "Siapa yang bertanggung jawab langsung atas kelancaran tugas room attendant?",
+          "pilihan": [
+            "Front Office Manager",
+            "Executive Housekeeper",
+            "General Manager",
+            "Chief Engineer"
+          ],
+          "kunci": "B"
+        },
+        {
+          "id": 1781662525252.1633,
+          "konten": "Berikut ini adalah alat kebersihan yang digunakan untuk membersihkan lantai, kecuali...",
+          "pilihan": [
+            "Mop",
+            "Vacuum cleaner",
+            "Broom",
+            "Steamer"
+          ],
+          "kunci": "D"
+        },
+        {
+          "id": 1781662525252.7366,
+          "konten": "Chemical yang digunakan untuk membersihkan kaca disebut...",
+          "pilihan": [
+            "Glass cleaner",
+            "Detergen",
+            "Disinfectant",
+            "Furniture polish"
+          ],
+          "kunci": "A"
+        },
+        {
+          "id": 1781662525252.3613,
+          "konten": "Apa tujuan utama dari daily cleaning di kamar hotel?",
+          "pilihan": [
+            "Menghemat tenaga staf",
+            "Menjaga kenyamanan dan kebersihan bagi tamu",
+            "Mengurangi biaya operasional",
+            "Mengurangi tugas housekeeper"
+          ],
+          "kunci": "B"
+        },
+        {
+          "id": 1781662525252.3694,
+          "konten": "Peralatan yang digunakan untuk membersihkan karpet adalah...",
+          "pilihan": [
+            "Squeegee",
+            "Duster",
+            "Vacuum cleaner",
+            "Mop"
+          ],
+          "kunci": "C"
+        },
+        {
+          "id": 1781662525252.7996,
+          "konten": "Dalam kode status kamar, ‘OCC’ berarti...",
+          "pilihan": [
+            "Kamar sedang direnovasi",
+            "Kamar terisi tamu",
+            "Kamar belum dibersihkan",
+            "Kamar kosong"
+          ],
+          "kunci": "B"
+        },
+        {
+          "id": 1781662525252.038,
+          "konten": "Penyimpanan peralatan housekeeping di hotel disebut...",
+          "pilihan": [
+            "Laundry room",
+            "Housekeeping office",
+            "Linen room",
+            "Pantry"
+          ],
+          "kunci": "C"
+        },
+        {
+          "id": 1781662525252.1648,
+          "konten": "Apa fungsi dari do not disturb (DND) sign pada kamar tamu?",
+          "pilihan": [
+            "Menginstruksikan housekeeping untuk segera membersihkan kamar",
+            "Memberitahukan tamu lain untuk tidak mengunjungi kamar",
+            "Memberi tahu housekeeping untuk tidak mengganggu tamu",
+            "Sebagai hiasan di pintu kamar"
+          ],
+          "kunci": "C"
+        },
+        {
+          "id": 1781662525252.4595,
+          "konten": "Apa istilah untuk pembersihan mendalam yang dilakukan secara berkala di kamar hotel?",
+          "pilihan": [
+            "Daily cleaning",
+            "Spring cleaning",
+            "Room check-up",
+            "Touch up cleaning"
+          ],
+          "kunci": "B"
+        },
+        {
+          "id": 1781662525252.9983,
+          "konten": "Peralatan berikut yang digunakan untuk membersihkan jendela adalah...",
+          "pilihan": [
+            "Squeegee",
+            "Mop",
+            "Broom",
+            "Scrubber"
+          ],
+          "kunci": "A"
+        },
+        {
+          "id": 1781662525252.4407,
+          "konten": "Bahan pembersih yang digunakan untuk menghilangkan noda lemak pada permukaan dapur adalah...",
+          "pilihan": [
+            "Glass cleaner",
+            "Degreaser",
+            "Disinfectant",
+            "Detergen"
+          ],
+          "kunci": "B"
+        },
+        {
+          "id": 1781662525252.9023,
+          "konten": "Laundry dalam housekeeping bertanggung jawab terhadap...",
+          "pilihan": [
+            "Keamanan tamu",
+            "Pembersihan area publik",
+            "Pencucian linen dan pakaian tamu",
+            "Penyediaan makanan"
+          ],
+          "kunci": "C"
+        },
+        {
+          "id": 1781662525252.224,
+          "konten": "Standar waktu pembersihan kamar oleh room attendant adalah...",
+          "pilihan": [
+            "5-10 menit",
+            "15-20 menit",
+            "30-40 menit",
+            "1 jam"
+          ],
+          "kunci": "B"
+        },
+        {
+          "id": 1781662525252.3215,
+          "konten": "Housekeeping trolley digunakan untuk...",
+          "pilihan": [
+            "Mengangkut barang bawaan tamu",
+            "Mengantarkan makanan ke kamar tamu",
+            "Membawa peralatan dan bahan pembersih ke kamar tamu",
+            "Mengantar tamu ke lobby"
+          ],
+          "kunci": "C"
+        },
+        {
+          "id": 1781662525252.771,
+          "konten": "Prosedur pertama dalam membersihkan kamar hotel adalah...",
+          "pilihan": [
+            "Mengganti linen tempat tidur",
+            "Menyapu lantai",
+            "Memeriksa status kamar",
+            "Membersihkan kamar mandi"
+          ],
+          "kunci": "C"
+        },
+        {
+          "id": 1781662525252.4023,
+          "konten": "Apa yang dimaksud dengan turn-down service?",
+          "pilihan": [
+            "Pembersihan mendalam pada siang hari",
+            "Pembersihan kamar pada malam hari sebelum tamu tidur",
+            "Proses mencuci linen",
+            "Pelayanan khusus bagi tamu VIP"
+          ],
+          "kunci": "B"
+        },
+        {
+          "id": 1781662525252.1763,
+          "konten": "Linen yang kotor harus segera dibawa ke...",
+          "pilihan": [
+            "Housekeeping trolley",
+            "Laundry room",
+            "Pantry",
+            "Lobby"
+          ],
+          "kunci": "B"
+        },
+        {
+          "id": 1781662525252.87,
+          "konten": "Apa tujuan dari disinfectant dalam housekeeping?",
+          "pilihan": [
+            "Membuat ruangan wangi",
+            "Menghilangkan kotoran biasa",
+            "Membunuh bakteri dan virus",
+            "Membersihkan kaca"
+          ],
+          "kunci": "C"
+        },
+        {
+          "id": 1781662525252.8643,
+          "konten": "Kamar hotel yang dalam proses perbaikan akan memiliki status...",
+          "pilihan": [
+            "OCC",
+            "OOO (Out of Order)",
+            "DND",
+            "VC (Vacant Clean)"
+          ],
+          "kunci": "B"
+        },
+        {
+          "id": 1781662525252.2139,
+          "konten": "Room attendant harus selalu membawa...",
+          "pilihan": [
+            "Kunci cadangan tamu",
+            "Guest list",
+            "Housekeeping report sheet",
+            "Kartu nama"
+          ],
+          "kunci": "C"
+        },
+        {
+          "id": 1781662525252.6538,
+          "konten": "Linen berikut yang paling sering diganti oleh housekeeping adalah...",
+          "pilihan": [
+            "Tirai jendela",
+            "Handuk dan sprei",
+            "Keset pintu",
+            "Sarung bantal kursi"
+          ],
+          "kunci": "B"
+        },
+        {
+          "id": 1781662525252.9514,
+          "konten": "Tujuan utama dari standard operating procedure (SOP) di housekeeping adalah...",
+          "pilihan": [
+            "Memudahkan tamu dalam mengatur kamar",
+            "Menstandarkan kualitas pelayanan dan efisiensi kerja",
+            "Mengurangi jam kerja staf",
+            "Meminimalkan pengeluaran hotel"
+          ],
+          "kunci": "B"
+        },
+        {
+          "id": 1781662525252.5867,
+          "konten": "Floor sign digunakan untuk …",
+          "pilihan": [
+            "Menandai kamar tamu",
+            "Memberi peringatan bahwa lantai sedang dibersihkan",
+            "Menyimpan chemical",
+            "Menyeka lantai"
+          ],
+          "kunci": "B"
+        },
+        {
+          "id": 1781662525252.1096,
+          "konten": "Form “Room Report” digunakan oleh …",
+          "pilihan": [
+            "Housekeeping Supervisor",
+            "Laundry Staff",
+            "Receptionist",
+            "Room Attendant"
+          ],
+          "kunci": "D"
+        },
+        {
+          "id": 1781662525253.9827,
+          "konten": "Laporan kehilangan barang tamu dicatat pada form …",
+          "pilihan": [
+            "Housekeeping Requisition Form",
+            "Lost and Found Report",
+            "Maintenance Report",
+            "Linen Control Sheet"
+          ],
+          "kunci": "B"
+        },
+        {
+          "id": 1781662525253.995,
+          "konten": "Chemical harus disimpan di …",
+          "pilihan": [
+            "Pantry",
+            "Lobby",
+            "Chemical store",
+            "Linen room"
+          ],
+          "kunci": "C"
+        },
+        {
+          "id": 1781662525253.7424,
+          "konten": "Untuk mengkilapkan lantai digunakan alat …",
+          "pilihan": [
+            "Polishing machine",
+            "Brushing machine",
+            "Vacuum cleaner",
+            "Steam cleaner"
+          ],
+          "kunci": "A"
+        },
+        {
+          "id": 1781662525253.4258,
+          "konten": "SOP Housekeeping berarti …",
+          "pilihan": [
+            "System Order Procedure",
+            "Standard Operating Procedure",
+            "Standard Operational Plan",
+            "Service Order Plan"
+          ],
+          "kunci": "B"
+        },
+        {
+          "id": 1781662525253.3015,
+          "konten": "Dalam bekerja, Room Attendant harus selalu menggunakan …",
+          "pilihan": [
+            "APD (Alat Pelindung Diri)",
+            "Seragam biasa",
+            "Pakaian santai",
+            "Sepatu olahraga"
+          ],
+          "kunci": "A"
+        },
+        {
+          "id": 1781662525253.0564,
+          "konten": "APD yang digunakan di housekeeping antara lain …",
+          "pilihan": [
+            "Helm dan rompi",
+            "Masker, sarung tangan, sepatu anti-slip",
+            "Dasi dan topi",
+            "Jas dan dasi"
+          ],
+          "kunci": "B"
+        },
+        {
+          "id": 1781662525253.5637,
+          "konten": "Salah satu tujuan penerapan K3 di housekeeping adalah …",
+          "pilihan": [
+            "Meningkatkan biaya operasional",
+            "Mencegah kecelakaan kerja",
+            "Menghemat waktu kerja",
+            "Mengurangi karyawan"
+          ],
+          "kunci": "B"
+        },
+        {
+          "id": 1781662525253.3318,
+          "konten": "“Occupied room” berarti kamar …",
+          "pilihan": [
+            "Sedang dibersihkan",
+            "Sedang ditempati tamu",
+            "Belum dibersihkan",
+            "Kosong siap jual"
+          ],
+          "kunci": "B"
+        }
+      ]
+    }
+  ],
+  "ujian": {
+    "aktifPaket": [
+      {
+        "paketId": 1781662503618,
+        "kelas": "X-DKV",
+        "bobotPG": 100,
+        "bobotEsai": 0
+      },
+      {
+        "paketId": 1781662525253,
+        "kelas": "X-PH",
+        "bobotPG": 100,
+        "bobotEsai": 0
+      }
+    ],
+    "durasi": 60,
+    "tampilkanNilai": false,
+    "maxPelanggaran": 2,
+    "pesanPelanggaran": "Anda terdeteksi curang, silakan lapor ke pengawas",
+    "deteksiPelanggaran": true,
+    "alarmType": "sirene",
+    "acakSoal": true,
+    "durasiPerPaket": false,
+    "alarmDurasi": 5000
+  },
+  "pengaturan": {
+    "namaSekolah": "SMK PEMBANGUNAN SURABAYA",
+    "namaAplikasi": "SUMATIF AKHIR SEMESTER",
+    "ukuranSekolah": 23,
+    "ukuranAplikasi": 17,
+    "tema": "blue",
+    "temaLogin": "green",
+    "layoutLogin": "modern"
+  },
+  "adminAuth": {
+    "password": "0ed9d86cdae422218d84e076ca53ebd702a5fb05a86eaea65c39af3ab442cd01",
+    "isSet": true
+  }
+}
